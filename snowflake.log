@@ -1,0 +1,77 @@
+{"level":"INFO","message":"[3:53:18.087 AM]: Creating new connection object"}
+{"level":"INFO","message":"[3:53:18.098 AM]: Creating Connection[id: 2c024361-30e0-4ee8-b8b8-923b96da5d51] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[3:53:18.099 AM]: Connection[id: 2c024361-30e0-4ee8-b8b8-923b96da5d51] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:53:18.100 AM]: Connection[id: 2c024361-30e0-4ee8-b8b8-923b96da5d51] - connection object created successfully."}
+{"level":"INFO","message":"[3:53:18.102 AM]: Connection[id: 2c024361-30e0-4ee8-b8b8-923b96da5d51] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:53:18.103 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:53:18.126 AM]: No client config detected."}
+{"level":"INFO","message":"[3:53:18.127 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:53:18.128 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:53:18.129 AM]: Connection[id: 2c024361-30e0-4ee8-b8b8-923b96da5d51] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:53:22.472 AM]: Connection[id: 2c024361-30e0-4ee8-b8b8-923b96da5d51] - connection established successfully after 4370.06 milliseconds"}
+{"level":"INFO","message":"[3:55:56.213 AM]: Creating new connection object"}
+{"level":"INFO","message":"[3:55:56.231 AM]: Creating Connection[id: dfd169c6-2ca2-49e3-9c54-8a90f462eb1d] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[3:55:56.232 AM]: Connection[id: dfd169c6-2ca2-49e3-9c54-8a90f462eb1d] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:55:56.233 AM]: Connection[id: dfd169c6-2ca2-49e3-9c54-8a90f462eb1d] - connection object created successfully."}
+{"level":"INFO","message":"[3:55:56.235 AM]: Connection[id: dfd169c6-2ca2-49e3-9c54-8a90f462eb1d] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:55:56.236 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:55:56.269 AM]: No client config detected."}
+{"level":"INFO","message":"[3:55:56.270 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:55:56.270 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:55:56.271 AM]: Connection[id: dfd169c6-2ca2-49e3-9c54-8a90f462eb1d] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:55:59.314 AM]: Connection[id: dfd169c6-2ca2-49e3-9c54-8a90f462eb1d] - connection established successfully after 3079.52 milliseconds"}
+{"level":"INFO","message":"[3:57:46.870 AM]: Creating new connection object"}
+{"level":"INFO","message":"[3:57:46.884 AM]: Creating Connection[id: 77008963-437c-42b6-ac37-56147521e996] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[3:57:46.885 AM]: Connection[id: 77008963-437c-42b6-ac37-56147521e996] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[3:57:46.886 AM]: Connection[id: 77008963-437c-42b6-ac37-56147521e996] - connection object created successfully."}
+{"level":"INFO","message":"[3:57:46.887 AM]: Connection[id: 77008963-437c-42b6-ac37-56147521e996] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[3:57:46.889 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[3:57:46.911 AM]: No client config detected."}
+{"level":"INFO","message":"[3:57:46.912 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[3:57:46.912 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[3:57:46.913 AM]: Connection[id: 77008963-437c-42b6-ac37-56147521e996] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[3:57:49.215 AM]: Connection[id: 77008963-437c-42b6-ac37-56147521e996] - connection established successfully after 2327.52 milliseconds"}
+{"level":"INFO","message":"[4:03:20.883 AM]: Creating new connection object"}
+{"level":"INFO","message":"[4:03:20.897 AM]: Creating Connection[id: f3009913-2d6a-452e-8ce5-a7279a30a2cc] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[4:03:20.898 AM]: Connection[id: f3009913-2d6a-452e-8ce5-a7279a30a2cc] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[4:03:20.900 AM]: Connection[id: f3009913-2d6a-452e-8ce5-a7279a30a2cc] - connection object created successfully."}
+{"level":"INFO","message":"[4:03:20.901 AM]: Connection[id: f3009913-2d6a-452e-8ce5-a7279a30a2cc] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[4:03:20.902 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[4:03:20.931 AM]: No client config detected."}
+{"level":"INFO","message":"[4:03:20.939 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[4:03:20.940 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[4:03:20.942 AM]: Connection[id: f3009913-2d6a-452e-8ce5-a7279a30a2cc] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[4:03:23.181 AM]: Connection[id: f3009913-2d6a-452e-8ce5-a7279a30a2cc] - connection established successfully after 2280.61 milliseconds"}
+{"level":"INFO","message":"[4:06:43.413 AM]: Creating new connection object"}
+{"level":"INFO","message":"[4:06:43.429 AM]: Creating Connection[id: 1029d037-3e75-42e1-9335-7ff2b5e771ba] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[4:06:43.430 AM]: Connection[id: 1029d037-3e75-42e1-9335-7ff2b5e771ba] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[4:06:43.431 AM]: Connection[id: 1029d037-3e75-42e1-9335-7ff2b5e771ba] - connection object created successfully."}
+{"level":"INFO","message":"[4:06:43.432 AM]: Connection[id: 1029d037-3e75-42e1-9335-7ff2b5e771ba] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[4:06:43.433 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[4:06:43.459 AM]: No client config detected."}
+{"level":"INFO","message":"[4:06:43.460 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[4:06:43.461 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[4:06:43.461 AM]: Connection[id: 1029d037-3e75-42e1-9335-7ff2b5e771ba] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[4:06:45.728 AM]: Connection[id: 1029d037-3e75-42e1-9335-7ff2b5e771ba] - connection established successfully after 2295.86 milliseconds"}
+{"level":"INFO","message":"[4:22:25.662 AM]: Creating new connection object"}
+{"level":"INFO","message":"[4:22:25.671 AM]: Creating Connection[id: 05938020-dc6f-4589-b3d7-f9c3b46733c2] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[4:22:25.673 AM]: Connection[id: 05938020-dc6f-4589-b3d7-f9c3b46733c2] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[4:22:25.675 AM]: Connection[id: 05938020-dc6f-4589-b3d7-f9c3b46733c2] - connection object created successfully."}
+{"level":"INFO","message":"[4:22:25.676 AM]: Connection[id: 05938020-dc6f-4589-b3d7-f9c3b46733c2] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[4:22:25.676 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[4:22:25.704 AM]: No client config detected."}
+{"level":"INFO","message":"[4:22:25.706 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[4:22:25.707 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[4:22:25.708 AM]: Connection[id: 05938020-dc6f-4589-b3d7-f9c3b46733c2] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[4:22:28.749 AM]: Connection[id: 05938020-dc6f-4589-b3d7-f9c3b46733c2] - connection established successfully after 3073.8 milliseconds"}
+{"level":"INFO","message":"[4:24:33.756 AM]: Creating new connection object"}
+{"level":"INFO","message":"[4:24:33.763 AM]: Creating Connection[id: df284a1b-9d3e-4e07-b10a-6ea10aed8b75] with host: JMNXLNX-DB92542.snowflakecomputing.com, account: JMNXLNX-DB92542, accessUrl: https://JMNXLNX-DB92542.snowflakecomputing.com, user: CHVLSWETHA, role: undefined, database: DEMO_DB, schema: DEMO_SCHEMA, warehouse: DEMO_WAREHOUSE, proxy was not configured, password is provided, region: undefined, authenticator: SNOWFLAKE, ocsp mode: FAIL_OPEN, os: win32, os version: 10.0.26200"}
+{"level":"INFO","message":"[4:24:33.764 AM]: Connection[id: df284a1b-9d3e-4e07-b10a-6ea10aed8b75] additional details: passcode in password is provided, passcode is not provided, private key is not provided, application: undefined, client name: snowflake-sdk, client version: 3.1.0, retry timeout: 300, private key path: undefined, private key pass is not provided, client store temporary credential: false, browser response timeout: 120000"}
+{"level":"INFO","message":"[4:24:33.765 AM]: Connection[id: df284a1b-9d3e-4e07-b10a-6ea10aed8b75] - connection object created successfully."}
+{"level":"INFO","message":"[4:24:33.766 AM]: Connection[id: df284a1b-9d3e-4e07-b10a-6ea10aed8b75] - async connecting. Associated Snowflake domain: GLOBAL"}
+{"level":"INFO","message":"[4:24:33.767 AM]: Trying to initialize Easy Logging"}
+{"level":"INFO","message":"[4:24:33.782 AM]: No client config detected."}
+{"level":"INFO","message":"[4:24:33.783 AM]: No config file path found. Client config will not be used."}
+{"level":"INFO","message":"[4:24:33.783 AM]: Easy Logging is disabled as no config has been found"}
+{"level":"INFO","message":"[4:24:33.784 AM]: Connection[id: df284a1b-9d3e-4e07-b10a-6ea10aed8b75] - authentication successful using: SNOWFLAKE"}
+{"level":"INFO","message":"[4:24:36.536 AM]: Connection[id: df284a1b-9d3e-4e07-b10a-6ea10aed8b75] - connection established successfully after 2769.38 milliseconds"}
